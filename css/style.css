@@ -1,0 +1,59 @@
+.navbar {
+    background-color: #142B4A;
+}
+
+
+/* Banner principal */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: brightness(75%);
+}
+
+.banner-conteudo {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 550px;
+}
+
+.banner-conteudo h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.banner-conteudo p {
+    font-size: 18px;
+}
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+#carouselExampleIndicators {
+    max-width: 1200px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+#carouselExampleIndicators .carousel-item img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+}
+.logo {
+    height: 100px;
+    width: auto;
+}
